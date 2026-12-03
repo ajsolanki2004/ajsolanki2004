@@ -38,16 +38,7 @@
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
----
 
-### 📊 GitHub Insights
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=ajsolanki2004&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Ajay Solanki's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajsolanki2004&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most Used Languages" />
-</p>
-
----
 
 ### 🔗 Let's Connect
 
